@@ -1,5 +1,5 @@
-Bright 6 JS Library Documentation
-=================================
+Overview
+--------
 
 Bright 6 is a family of products designed for small businesses who use Microsoft Office 365.
 It provides tools that help employees in small companies to take care of their tasks more
