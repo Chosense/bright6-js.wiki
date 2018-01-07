@@ -1,0 +1,1 @@
+This class is your entry point to your Bright 6 data.
