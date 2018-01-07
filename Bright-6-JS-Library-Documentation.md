@@ -7,3 +7,8 @@ efficiently and effortlessly.
 
 SharePoint Online modern sites are used to store the data that Bright 6 uses. This library
 helps application developers to work with that data more easily.
+
+Classes
+-------
+
+- [AppContext](AppContext-class) class
